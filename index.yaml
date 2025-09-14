@@ -1,0 +1,42 @@
+apiVersion: v1
+entries:
+  slurm-operator-crds:
+  - annotations:
+      license: Apache-2.0
+    apiVersion: v2
+    created: "2025-09-14T16:10:02.099738033Z"
+    description: Slurm Operator CRDs
+    digest: 374d3ed6134803e05542b8d2f4ff91bd7df5f149e60323a8a505d7e9e57e336d
+    home: https://slinky.schedmd.com/
+    icon: https://github.com/SlinkyProject/docs/blob/main/docs/_static/images/slinky.svg
+    maintainers:
+    - email: slinky@schedmd.com
+      name: SchedMD LLC.
+      url: https://support.schedmd.com/
+    name: slurm-operator-crds
+    sources:
+    - https://github.com/SlinkyProject/slurm-operator
+    type: application
+    urls:
+    - https://jamesbeedy.github.io/slurm-operator/slurm-operator-crds-0.4.0.tgz
+    version: 0.4.0
+  - annotations:
+      license: Apache-2.0
+    apiVersion: v2
+    created: "2025-09-14T16:10:02.100354839Z"
+    description: Slurm Operator CRDs
+    digest: 374d3ed6134803e05542b8d2f4ff91bd7df5f149e60323a8a505d7e9e57e336d
+    home: https://slinky.schedmd.com/
+    icon: https://github.com/SlinkyProject/docs/blob/main/docs/_static/images/slinky.svg
+    maintainers:
+    - email: slinky@schedmd.com
+      name: SchedMD LLC.
+      url: https://support.schedmd.com/
+    name: slurm-operator-crds
+    sources:
+    - https://github.com/SlinkyProject/slurm-operator
+    type: application
+    urls:
+    - https://jamesbeedy.github.io/slurm-operator/_dist/slurm-operator-crds-0.4.0.tgz
+    version: 0.4.0
+generated: "2025-09-14T16:10:02.099076724Z"
